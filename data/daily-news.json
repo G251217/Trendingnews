@@ -1,42 +1,42 @@
 {
-  "targetDate": "2026-11-23",
-  "status": "今日采集暂不可用，正在展示最近一次成功榜单",
+  "targetDate": "2026-11-25",
+  "status": "已按北京时间汇总今日资讯；就业优先济南与杭州机会",
   "items": [
     {
-      "id": "2026-11-23-1",
+      "id": "2026-11-25-1",
       "rank": 1,
-      "title": "不要错过！这家驻济省属事业单位公开招聘了~",
+      "title": "18人！这家驻济省属事业单位公开招聘了",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-11-23",
+      "publishedAt": "2026-11-25",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
         "政策"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_611c24ed823140cba21ef840bd6d9723.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_e4ff5b2235df4e2cb86a7fc75f71168d.html"
     },
     {
-      "id": "2026-11-23-2",
+      "id": "2026-11-25-2",
       "rank": 2,
-      "title": "2026年全国城市联合招聘高校毕业生秋季专场网络招聘会（第14场）",
+      "title": "178人！山东钢铁集团公开招聘了",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-11-23",
+      "publishedAt": "2026-11-25",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
         "政策"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_5a4eb927a1c34f188d8073780892c2d4.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_9402195069064cbca5d6dc6502fd293f.html"
     },
     {
-      "id": "2026-11-23-3",
+      "id": "2026-11-25-3",
       "rank": 3,
-      "title": "待遇优厚 不要错过！山东省联社公开招聘啦",
+      "title": "区县联播丨天桥 章丘：举办2026年政府开放日人社政策专场活动 举办零工、农民工专场招聘会暨“职业指导+”专项活动",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-11-23",
+      "publishedAt": "2026-11-25",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
         "政策"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_6425e6ddf7ca40528c90ecd8ca9124e4.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18310/art/2026/art_5db1a15df6464bbc87c8c0412788b46a.html"
     }
   ]
 }
