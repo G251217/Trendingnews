@@ -1,56 +1,30 @@
 {
-  "targetDate": "2026-11-27",
-  "status": "今日采集暂不可用，正在展示最近一次成功榜单",
+  "targetDate": "2026-11-30",
+  "status": "已按北京时间汇总今日资讯；就业优先济南与杭州机会",
   "items": [
     {
-      "id": "2026-11-27-1",
+      "id": "2026-11-30-1",
       "rank": 1,
-      "title": "职聘齐鲁聚英才 乐业山东启新程——2026年山东省人力资源市场系列招聘会圆满收官",
+      "title": "招聘若干人 济南有岗位！这家央企公开招聘了",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-11-27",
+      "publishedAt": "2026-11-30",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
-        "政策",
-        "赚钱风口"
+        "政策"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_84fe8beb8a2349c4a9d2b12ad474df43.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_6efbb2dab5b14bffb847474a6cbada2f.html"
     },
     {
-      "id": "2026-11-27-2",
+      "id": "2026-11-30-2",
       "rank": 2,
-      "title": "28人！这家驻济省属企业公开招聘了",
+      "title": "132人！济南有岗！中国银联公开招聘了",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-11-27",
-      "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
-      "tags": [
-        "政策",
-        "赚钱风口"
-      ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_7a7a5454dc754b8bb1201710c075061a.html"
-    },
-    {
-      "id": "2026-11-27-3",
-      "rank": 3,
-      "title": "不要错过！这些驻济省属事业单位公开招聘了",
-      "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-11-27",
+      "publishedAt": "2026-11-30",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
         "政策"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_94cde69494964c43b0a81892385d8b29.html"
-    },
-    {
-      "id": "2026-11-27-4",
-      "rank": 4,
-      "title": "2026年全国城市联合招聘高校毕业生秋季专场网络招聘会（第16场）",
-      "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-11-27",
-      "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
-      "tags": [
-        "政策"
-      ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_eea2f99894f84bd499d814033ccb2547.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_1f7947fa06b445399b22f9ab593d582e.html"
     }
   ]
 }
