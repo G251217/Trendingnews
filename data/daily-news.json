@@ -1,19 +1,30 @@
 {
-  "targetDate": "2026-12-07",
-  "status": "今日采集暂不可用，正在展示最近一次成功榜单",
+  "targetDate": "2026-12-08",
+  "status": "已按北京时间汇总今日资讯；就业优先济南与杭州机会",
   "items": [
     {
-      "id": "2026-12-07-1",
+      "id": "2026-12-08-1",
       "rank": 1,
-      "title": "2026年度第二批博士（后）人才新创办企业 资助项目入选企业公示",
+      "title": "济南市人力资源和社会保障局关于公布济南市2026年度高技能（技术）人才特色培训基地和技能（技术）大师工作室项目建设单位的通知",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-07",
+      "publishedAt": "2026-12-08",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
-        "政策",
-        "赚钱风口"
+        "政策"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18578/art/2026/art_515d05ff568a4ade936c635c3f3e1240.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col39924/art/2026/art_e16895b669c34273bf04ed5dff672c3e.html"
+    },
+    {
+      "id": "2026-12-08-2",
+      "rank": 2,
+      "title": "济南住房公积金中心召开廉政警示教育会",
+      "source": "济南住房公积金中心",
+      "publishedAt": "2026-12-08",
+      "summary": "面向济南毕业求职或独立生活直接相关的济南住房公积金中心公开资讯。",
+      "tags": [
+        "政策"
+      ],
+      "url": "https://gjj.jinan.gov.cn/col/col11194/art/2026/art_c2738b18fbcd4951bbdb6cab7a7b64c5.html"
     }
   ]
 }
