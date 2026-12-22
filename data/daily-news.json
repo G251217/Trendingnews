@@ -1,31 +1,56 @@
 {
-  "targetDate": "2026-12-21",
-  "status": "今日采集暂不可用，正在展示最近一次成功榜单",
+  "targetDate": "2026-12-22",
+  "status": "已按北京时间汇总今日资讯；就业优先济南与杭州机会",
   "items": [
     {
-      "id": "2026-12-21-1",
+      "id": "2026-12-22-1",
       "rank": 1,
-      "title": "2026年度博士后创业支持政策入选企业公示",
+      "title": "不要错过！这家驻济省属企业公开招聘了",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-21",
+      "publishedAt": "2026-12-22",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
         "政策",
         "赚钱风口"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18578/art/2026/art_02986ecb3779498d94b8ebb05f76f5b2.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_6a8dc6f40f0646aba8d8a2611d0daca7.html"
     },
     {
-      "id": "2026-12-21-2",
+      "id": "2026-12-22-2",
       "rank": 2,
-      "title": "济南市人力资源和社会保障局关于发布2025年人力资源市场工资价位的通知",
+      "title": "职引未来——2026年济南市人力资源市场高校毕业生就业服务专项行动网络招聘会（第6场）",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-21",
-      "summary": "来自济南市人力资源和社会保障局的公开信息，已按主题相关性纳入今日热点候选。",
+      "publishedAt": "2026-12-22",
+      "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
+        "政策",
         "赚钱风口"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18578/art/2026/art_54e067ed4e1d4e3d939952aa4b74b08e.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_57ceb5fceaf3444d92405a0602cf59fa.html"
+    },
+    {
+      "id": "2026-12-22-3",
+      "rank": 3,
+      "title": "关于2026年度齐鲁高技能人才济南市人选的公示公告",
+      "source": "济南市人力资源和社会保障局",
+      "publishedAt": "2026-12-22",
+      "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
+      "tags": [
+        "政策"
+      ],
+      "url": "https://jnhrss.jinan.gov.cn/col/col18578/art/2026/art_f730997a91d149ef990a9540c338911e.html"
+    },
+    {
+      "id": "2026-12-22-4",
+      "rank": 4,
+      "title": "招聘若干人 济南有岗位！这家央企公开招聘了",
+      "source": "济南市人力资源和社会保障局",
+      "publishedAt": "2026-12-22",
+      "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
+      "tags": [
+        "政策"
+      ],
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_e4db8be460374e1a906ba76a21ba53df.html"
     }
   ]
 }
