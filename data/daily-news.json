@@ -1,39 +1,52 @@
 {
-  "targetDate": "2026-12-22",
-  "status": "今日采集暂不可用，正在展示最近一次成功榜单",
+  "targetDate": "2026-12-23",
+  "status": "已按北京时间汇总今日资讯；就业优先济南与杭州机会",
   "items": [
     {
-      "id": "2026-12-22-1",
+      "id": "2026-12-23-1",
       "rank": 1,
-      "title": "不要错过！这家驻济省属企业公开招聘了",
+      "title": "关于确定济南市2026年度高能级和特色化博士（后）创新创业园的公示",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-22",
+      "publishedAt": "2026-12-23",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
         "政策",
         "赚钱风口"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_6a8dc6f40f0646aba8d8a2611d0daca7.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18578/art/2026/art_f1e74fc30bd24e32b7b128dfea1340e2.html"
     },
     {
-      "id": "2026-12-22-2",
+      "id": "2026-12-23-2",
       "rank": 2,
       "title": "职引未来——2026年济南市人力资源市场高校毕业生就业服务专项行动网络招聘会（第6场）",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-22",
+      "publishedAt": "2026-12-23",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
         "政策",
         "赚钱风口"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_57ceb5fceaf3444d92405a0602cf59fa.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_bce5ab7f4e58441282d6372116c7f613.html"
     },
     {
-      "id": "2026-12-22-3",
+      "id": "2026-12-23-3",
       "rank": 3,
+      "title": "从公积金提取到现房销售 住房消费“组合拳”协同发力",
+      "source": "济南住房公积金中心",
+      "publishedAt": "2026-12-23",
+      "summary": "面向济南毕业求职或独立生活直接相关的济南住房公积金中心公开资讯。",
+      "tags": [
+        "政策",
+        "赚钱风口"
+      ],
+      "url": "https://gjj.jinan.gov.cn/col/col11195/art/2026/art_207fc416fa9f494cb7a74a15eedde3e3.html"
+    },
+    {
+      "id": "2026-12-23-4",
+      "rank": 4,
       "title": "关于2026年度齐鲁高技能人才济南市人选的公示公告",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-22",
+      "publishedAt": "2026-12-23",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
         "政策"
@@ -41,16 +54,16 @@
       "url": "https://jnhrss.jinan.gov.cn/col/col18578/art/2026/art_f730997a91d149ef990a9540c338911e.html"
     },
     {
-      "id": "2026-12-22-4",
-      "rank": 4,
-      "title": "招聘若干人 济南有岗位！这家央企公开招聘了",
+      "id": "2026-12-23-5",
+      "rank": 5,
+      "title": "505+217人！山东黄金集团公开招聘了",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-22",
+      "publishedAt": "2026-12-23",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
         "政策"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_e4db8be460374e1a906ba76a21ba53df.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_f74856cb86b44c2b9b91fc32b2d4271f.html"
     }
   ]
 }
