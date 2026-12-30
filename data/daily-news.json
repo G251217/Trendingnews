@@ -1,68 +1,57 @@
 {
-  "targetDate": "2026-12-25",
-  "status": "今日采集暂不可用，正在展示最近一次成功榜单",
+  "targetDate": "2026-12-30",
+  "status": "已按北京时间汇总今日资讯；就业优先济南与杭州机会",
   "items": [
     {
-      "id": "2026-12-25-1",
+      "id": "2026-12-30-1",
       "rank": 1,
-      "title": "本周六 职引未来——2026年济南市人力资源市场高校毕业生就业服务专项行动招聘会邀请您来",
+      "title": "不要错过！这家驻济国有控股企业公开招聘了",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-25",
+      "publishedAt": "2026-12-30",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
         "政策",
         "赚钱风口"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_eb69959995f34d6b8314f2a2b93920f9.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_78b54c3ae111450ab8a48eeda2ef3a7f.html"
     },
     {
-      "id": "2026-12-25-2",
+      "id": "2026-12-30-2",
       "rank": 2,
-      "title": "职引未来——2026年济南市人力资源市场高校毕业生就业服务专项行动网络招聘会（第7场）",
+      "title": "职引未来——2026年济南市人力资源市场高校毕业生就业服务专项行动网络招聘会（第8场）",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-25",
+      "publishedAt": "2026-12-30",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
         "政策",
         "赚钱风口"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_833112e6d2b9474d991c6a85b750434c.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_169cf251f3f247c2a072aa3f54845e56.html"
     },
     {
-      "id": "2026-12-25-3",
+      "id": "2026-12-30-3",
       "rank": 3,
-      "title": "30人！济南新旧动能转换起步区社区工作者招聘了",
+      "title": "济南市人力资源和社会保障局关于公布2026年市级创业孵化（示范）基地复审结果的通知",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-25",
+      "publishedAt": "2026-12-30",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
-        "政策"
+        "政策",
+        "赚钱风口"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_8909aaf433084d86b995488f7b357b66.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col39924/art/2026/art_7dd5baa0049a4ea2b528a36cdf1aae39.html"
     },
     {
-      "id": "2026-12-25-4",
+      "id": "2026-12-30-4",
       "rank": 4,
-      "title": "不要错过！这家驻济省属事业单位公开招聘了",
+      "title": "不要错过！山东省财金集团子公司公开招聘",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-25",
+      "publishedAt": "2026-12-30",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
         "政策"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_9ef0d388077f49108d06d8d2bb70a152.html"
-    },
-    {
-      "id": "2026-12-25-5",
-      "rank": 5,
-      "title": "区县联播丨市中 长清：关口前移多元发力 推动劳动争议源头预防前端化解 精准对接搭桥梁 访企拓岗促就业",
-      "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-25",
-      "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
-      "tags": [
-        "政策"
-      ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18310/art/2026/art_ad3769dc04e2441dba6f41a2838f7325.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_88b1ff1dcc0e4bff91182b2f1369785b.html"
     }
   ]
 }
