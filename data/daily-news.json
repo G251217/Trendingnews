@@ -1,57 +1,79 @@
 {
-  "targetDate": "2026-12-30",
-  "status": "今日采集暂不可用，正在展示最近一次成功榜单",
+  "targetDate": "2026-12-31",
+  "status": "已按北京时间汇总今日资讯；就业优先济南与杭州机会",
   "items": [
     {
-      "id": "2026-12-30-1",
+      "id": "2026-12-31-1",
       "rank": 1,
-      "title": "不要错过！这家驻济国有控股企业公开招聘了",
+      "title": "提供就业岗位400个！达沃智慧产业园这3家企业招聘啦~",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-30",
+      "publishedAt": "2026-12-31",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
         "政策",
         "赚钱风口"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_78b54c3ae111450ab8a48eeda2ef3a7f.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_5c1864aec7f643619834579bbecd9bc1.html"
     },
     {
-      "id": "2026-12-30-2",
+      "id": "2026-12-31-2",
       "rank": 2,
-      "title": "职引未来——2026年济南市人力资源市场高校毕业生就业服务专项行动网络招聘会（第8场）",
+      "title": "招聘若干人 济南有岗位！这家央企公开招聘了",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-30",
+      "publishedAt": "2026-12-31",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
-        "政策",
-        "赚钱风口"
+        "政策"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_169cf251f3f247c2a072aa3f54845e56.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_57c37d218d4e42f18788628416ee3ef7.html"
     },
     {
-      "id": "2026-12-30-3",
+      "id": "2026-12-31-3",
       "rank": 3,
-      "title": "济南市人力资源和社会保障局关于公布2026年市级创业孵化（示范）基地复审结果的通知",
+      "title": "《济南日报》刊文：让社保卡成为群众的幸福卡！济南社保卡居民服务守护生命全周期",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-30",
+      "publishedAt": "2026-12-31",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
-        "政策",
-        "赚钱风口"
+        "政策"
       ],
-      "url": "https://jnhrss.jinan.gov.cn/col/col39924/art/2026/art_7dd5baa0049a4ea2b528a36cdf1aae39.html"
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_ebb6bc9999c64ba9b0e51e8ee2eeb9cb.html"
     },
     {
-      "id": "2026-12-30-4",
+      "id": "2026-12-31-4",
       "rank": 4,
       "title": "不要错过！山东省财金集团子公司公开招聘",
       "source": "济南市人力资源和社会保障局",
-      "publishedAt": "2026-12-30",
+      "publishedAt": "2026-12-31",
       "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
       "tags": [
         "政策"
       ],
       "url": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_88b1ff1dcc0e4bff91182b2f1369785b.html"
+    },
+    {
+      "id": "2026-12-31-5",
+      "rank": 5,
+      "title": "市中人社：精准服务职称评审激活专技人才动能",
+      "source": "济南市人力资源和社会保障局",
+      "publishedAt": "2026-12-31",
+      "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
+      "tags": [
+        "政策"
+      ],
+      "url": "https://jnhrss.jinan.gov.cn/col/col18310/art/2026/art_8427299a253445f28746fd39b96db003.html"
+    },
+    {
+      "id": "2026-12-31-6",
+      "rank": 6,
+      "title": "区县联播丨槐荫 长清：“双圈融合”服务能级跃升行动圆满收官 “五链协同”强技能 培训赋能促就业",
+      "source": "济南市人力资源和社会保障局",
+      "publishedAt": "2026-12-31",
+      "summary": "面向济南毕业求职或独立生活直接相关的济南市人力资源和社会保障局公开资讯。",
+      "tags": [
+        "政策"
+      ],
+      "url": "https://jnhrss.jinan.gov.cn/col/col18310/art/2026/art_4f938ebb0d71404ca43e589f89bf2116.html"
     }
   ]
 }
